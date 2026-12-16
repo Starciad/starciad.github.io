@@ -175,3 +175,23 @@
     cursor: pointer;
     border-radius: 4px;
 }
+
+/* WORK IN PROGRESS */
+
+.work-in-progress {
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+
+    background: var(--color-button);
+    border-left: 3px solid var(--color-accent);
+    border-radius: 0.25rem;
+}
+
+.work-in-progress h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+}
+
+.work-in-progress p:last-child {
+    margin-bottom: 0;
+}

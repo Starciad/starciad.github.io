@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: learning
 label: high-school
 section: learning

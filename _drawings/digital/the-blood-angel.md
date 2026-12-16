@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: drawing
 label: the-blood-angel
 section: hobbies

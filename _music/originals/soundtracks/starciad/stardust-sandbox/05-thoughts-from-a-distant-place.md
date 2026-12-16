@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: music
 label: 05-thoughts-from-a-distant-place
 section: hobbies

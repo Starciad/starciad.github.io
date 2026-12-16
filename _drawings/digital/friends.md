@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: drawing
 label: friends
 section: hobbies

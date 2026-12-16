@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: painting
 label: the-little-prince
 section: hobbies

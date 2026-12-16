@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: music
 label: 06-the-desire-for-a-better-future
 section: hobbies

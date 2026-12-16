@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: drawing
 label: ataraxia
 section: hobbies

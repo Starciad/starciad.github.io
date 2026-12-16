@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: learning
 label: effective-modern-cpp
 section: learning

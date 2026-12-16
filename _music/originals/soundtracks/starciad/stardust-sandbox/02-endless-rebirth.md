@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: music
 label: 02-endless-rebirth
 section: hobbies

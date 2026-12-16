@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: learning
 label: low-level-programming-c-assembly-and-program-execution-on-intel-64-architecture
 section: learning

@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: learning
 label: computer-science
 section: learning

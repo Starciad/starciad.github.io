@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: animation
 label: dysphoria
 section: hobbies

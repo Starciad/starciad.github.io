@@ -1,4 +1,6 @@
 ---
+work_in_progress: true
+
 layout: music
 label: sweden
 section: hobbies
